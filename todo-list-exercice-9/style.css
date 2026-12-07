@@ -1,0 +1,202 @@
+/* Exercice 9 - Style de la to-do list */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete */
+.entete {
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+/* Contenu */
+.contenu {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #222831;
+    font-size: 28px;
+}
+
+.intro {
+    color: #888888;
+}
+
+/* Formulaire */
+form {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #00adb5;
+}
+
+.erreur {
+    color: crimson;
+    font-size: 13px;
+    min-height: 18px;
+    margin: 6px 0;
+}
+
+/* Boutons */
+button {
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 16px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #007d83;
+}
+
+button.gris {
+    background-color: #888888;
+}
+
+button.gris:hover {
+    background-color: #666666;
+}
+
+/* Filtres */
+.filtres {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.filtre {
+    background-color: white;
+    color: #00adb5;
+    border: 1px solid #00adb5;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.filtre:hover {
+    background-color: #e6f7f8;
+}
+
+/* Le filtre choisi */
+.filtre.actif {
+    background-color: #00adb5;
+    color: white;
+}
+
+/* La liste */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+li input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+li .texte {
+    flex: 1;
+}
+
+/* Une tache faite est barree et grisee */
+li.faite .texte {
+    text-decoration: line-through;
+    color: #aaaaaa;
+}
+
+.supprimer {
+    background-color: transparent;
+    color: crimson;
+    padding: 4px 8px;
+    font-size: 16px;
+}
+
+.supprimer:hover {
+    background-color: #fde8ec;
+}
+
+.liste-vide {
+    color: #888888;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Bas de la liste */
+.bas-liste {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+#compteur {
+    color: #888888;
+    font-size: 14px;
+}
+
+/* La classe "cache" rend un element invisible */
+.cache {
+    display: none;
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+/* Sur telephone */
+@media (max-width: 500px) {
+    .bas-liste {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 9 - Ma to-do list</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+</div>
+
+<div class="contenu">
+
+<h1>Ma to-do list</h1>
+<p class="intro">Ajoute tes tâches, coche-les quand elles sont faites. Elles restent enregistrées même si tu fermes la page.</p>
+
+<!-- Formulaire pour ajouter une tache -->
+<form id="formulaire">
+<input type="text" id="champ-tache" placeholder="Ex : réviser le SQL pour le BTS" maxlength="80">
+<button type="submit">Ajouter</button>
+</form>
+<p id="erreur" class="erreur"></p>
+
+<!-- Boutons pour filtrer la liste -->
+<div class="filtres">
+<button class="filtre actif" data-filtre="toutes">Toutes</button>
+<button class="filtre" data-filtre="a-faire">À faire</button>
+<button class="filtre" data-filtre="faites">Faites</button>
+</div>
+
+<!-- La liste est remplie par le JavaScript -->
+<ul id="liste"></ul>
+
+<p id="liste-vide" class="liste-vide">Aucune tâche pour le moment.</p>
+
+<div class="bas-liste">
+<p id="compteur">0 tâche à faire</p>
+<button id="vider" class="gris">Supprimer les tâches faites</button>
+</div>
+
+</div>
+
+<div class="pied">
+<p>Exercice 9 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -8,6 +8,7 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 |---|---|---|---|
 | [todo-list-exercice-9](./todo-list-exercice-9) | 9e site : une to-do list (ajouter, cocher, supprimer, filtrer) qui garde les tâches en mémoire | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/todo-list-exercice-9/) |
 | [quiz-exercice-10](./quiz-exercice-10) | 10e site : un quiz de 8 questions (HTML, CSS, JS, SQL) avec chrono, correction et meilleur score | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/quiz-exercice-10/) |
+| [meteo-exercice-11](./meteo-exercice-11) | 11e site : une appli météo qui interroge une vraie API (météo actuelle + 5 jours) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/meteo-exercice-11/) |
 
 ## Ce que j'ai appris
 
@@ -30,6 +31,16 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 - Faire avancer une barre de progression en changeant `style.width`
 - Calculer un pourcentage et afficher un message différent avec `if` / `else if`
 - Garder le meilleur score avec `localStorage` et convertir le texte avec `Number()`
+
+**Exercice 11**
+- Interroger une API (Open-Meteo, gratuite et sans clé) avec `fetch()`
+- Attendre la réponse du serveur avec `async` / `await`
+- Transformer la réponse en objet JavaScript avec `.json()`
+- Enchaîner deux appels : d'abord trouver la ville (latitude / longitude), puis sa météo
+- Gérer les erreurs (ville introuvable, serveur indisponible) avec `try` / `catch` et `throw new Error()`
+- Protéger le texte dans une adresse avec `encodeURIComponent()`
+- Parcourir les tableaux de prévisions avec une boucle `for`
+- Utiliser les dates avec `new Date()` et `getDay()`
 
 ---
 Auteur : Théo Dorival (nyxatlas)

@@ -7,6 +7,7 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 | Projet | Description | Langages | Voir le site |
 |---|---|---|---|
 | [todo-list-exercice-9](./todo-list-exercice-9) | 9e site : une to-do list (ajouter, cocher, supprimer, filtrer) qui garde les tâches en mémoire | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/todo-list-exercice-9/) |
+| [quiz-exercice-10](./quiz-exercice-10) | 10e site : un quiz de 8 questions (HTML, CSS, JS, SQL) avec chrono, correction et meilleur score | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/quiz-exercice-10/) |
 
 ## Ce que j'ai appris
 
@@ -19,6 +20,16 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 - Lire un attribut `data-` avec `dataset`
 - Afficher du texte tapé par l'utilisateur avec `textContent` (et pas `innerHTML`) pour éviter d'exécuter du code
 - Nettoyer une saisie avec `trim()`
+
+**Exercice 10**
+- Stocker les questions dans un tableau d'objets (question, choix, bonne réponse, explication)
+- Passer d'un écran à l'autre (accueil, question, résultat) en ajoutant ou enlevant une classe
+- Faire un compte à rebours avec `setInterval()` et l'arrêter avec `clearInterval()`
+- Récupérer l'index dans une boucle avec `forEach(function (element, index) { ... })`
+- Désactiver des boutons avec `disabled` une fois la réponse donnée
+- Faire avancer une barre de progression en changeant `style.width`
+- Calculer un pourcentage et afficher un message différent avec `if` / `else if`
+- Garder le meilleur score avec `localStorage` et convertir le texte avec `Number()`
 
 ---
 Auteur : Théo Dorival (nyxatlas)

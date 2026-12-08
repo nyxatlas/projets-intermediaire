@@ -1,0 +1,181 @@
+/* Exercice 10 - Style du quiz */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete */
+.entete {
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+/* Contenu */
+.contenu {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #222831;
+    font-size: 28px;
+}
+
+h2 {
+    color: #222831;
+    font-size: 20px;
+}
+
+/* Les ecrans sont des cartes blanches */
+.carte {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+/* La classe "cache" rend un element invisible */
+.cache {
+    display: none;
+}
+
+/* Boutons */
+button {
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 16px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #007d83;
+}
+
+/* Haut de la question : numero a gauche, chrono a droite */
+.haut-question {
+    display: flex;
+    justify-content: space-between;
+    color: #888888;
+    font-size: 14px;
+}
+
+.haut-question p {
+    margin: 0 0 8px 0;
+}
+
+#chrono {
+    font-weight: bold;
+}
+
+/* Le chrono devient rouge a la fin */
+#chrono.urgent {
+    color: crimson;
+}
+
+/* Barre de progression */
+.barre {
+    background-color: #eeeeee;
+    border-radius: 5px;
+    height: 8px;
+    overflow: hidden;
+}
+
+#barre-progression {
+    background-color: #00adb5;
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s;
+}
+
+/* Les boutons de reponse */
+#reponses {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.reponse {
+    background-color: white;
+    color: #333333;
+    border: 1px solid #cccccc;
+    text-align: left;
+}
+
+.reponse:hover {
+    background-color: #e6f7f8;
+    border-color: #00adb5;
+}
+
+/* Une fois qu'on a repondu, on ne peut plus cliquer */
+.reponse:disabled {
+    cursor: default;
+}
+
+.reponse:disabled:hover {
+    background-color: white;
+    border-color: #cccccc;
+}
+
+.reponse.bonne,
+.reponse.bonne:disabled:hover {
+    background-color: #e3f8ec;
+    border-color: #2ecc71;
+    color: #1e8449;
+}
+
+.reponse.mauvaise,
+.reponse.mauvaise:disabled:hover {
+    background-color: #fde8ec;
+    border-color: crimson;
+    color: crimson;
+}
+
+.explication {
+    color: #555555;
+    font-size: 14px;
+    min-height: 20px;
+}
+
+/* Resultat */
+#ecran-resultat {
+    text-align: center;
+}
+
+.score {
+    font-size: 40px;
+    font-weight: bold;
+    color: #00adb5;
+    margin: 10px 0;
+}
+
+.petit-texte {
+    font-size: 13px;
+    color: #888888;
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}

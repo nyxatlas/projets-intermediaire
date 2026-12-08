@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 11 - Ma météo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+</div>
+
+<div class="contenu">
+
+<h1>Ma météo</h1>
+<p class="intro">Tape le nom d'une ville pour voir la météo actuelle et les 5 prochains jours.</p>
+
+<!-- Recherche d'une ville -->
+<form id="formulaire">
+<input type="text" id="champ-ville" placeholder="Ex : Paris, Lyon, Marseille...">
+<button type="submit">Rechercher</button>
+</form>
+
+<!-- Message de chargement ou d'erreur -->
+<p id="message" class="message"></p>
+
+<!-- Meteo actuelle (cachee au debut) -->
+<div id="meteo-actuelle" class="carte cache">
+<p id="nom-ville" class="nom-ville">...</p>
+<div class="ligne-actuelle">
+<p id="icone" class="icone">☀️</p>
+<div>
+<p id="temperature" class="temperature">-- °C</p>
+<p id="description">...</p>
+</div>
+</div>
+<div class="details">
+<p>Ressenti : <strong id="ressenti">--</strong></p>
+<p>Humidité : <strong id="humidite">--</strong></p>
+<p>Vent : <strong id="vent">--</strong></p>
+</div>
+</div>
+
+<!-- Previsions sur 5 jours -->
+<div id="previsions" class="previsions"></div>
+
+<p class="petit-texte">Données météo : <a href="https://open-meteo.com/" target="_blank">Open-Meteo</a></p>
+
+</div>
+
+<div class="pied">
+<p>Exercice 11 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

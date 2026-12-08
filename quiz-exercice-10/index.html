@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 10 - Quiz du développeur web</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+</div>
+
+<div class="contenu">
+
+<h1>Quiz du développeur web</h1>
+
+<!-- Ecran 1 : accueil -->
+<div id="ecran-accueil" class="carte">
+<p>8 questions sur le HTML, le CSS, le JavaScript et le SQL.</p>
+<p>Tu as <strong>15 secondes</strong> par question. Bonne chance !</p>
+<button id="bouton-commencer">Commencer</button>
+</div>
+
+<!-- Ecran 2 : une question -->
+<div id="ecran-question" class="carte cache">
+<div class="haut-question">
+<p id="numero-question">Question 1 / 8</p>
+<p id="chrono">15 s</p>
+</div>
+<div class="barre"><div id="barre-progression"></div></div>
+<h2 id="texte-question">...</h2>
+<div id="reponses"></div>
+<p id="explication" class="explication"></p>
+<button id="bouton-suivant" class="cache">Question suivante</button>
+</div>
+
+<!-- Ecran 3 : resultat -->
+<div id="ecran-resultat" class="carte cache">
+<h2>Résultat</h2>
+<p id="score" class="score">0 / 8</p>
+<p id="message-score"></p>
+<p id="meilleur-score" class="petit-texte"></p>
+<button id="bouton-rejouer">Rejouer</button>
+</div>
+
+</div>
+
+<div class="pied">
+<p>Exercice 10 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

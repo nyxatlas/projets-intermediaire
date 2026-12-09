@@ -1,0 +1,171 @@
+/* Exercice 13 - Style du morpion */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete */
+.entete {
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+/* Contenu */
+.contenu {
+    max-width: 420px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #222831;
+    font-size: 26px;
+}
+
+.intro {
+    color: #888888;
+}
+
+/* Options */
+.options {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+select {
+    padding: 7px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+button {
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #007d83;
+}
+
+button.gris {
+    background-color: #888888;
+    font-size: 13px;
+}
+
+button.gris:hover {
+    background-color: #666666;
+}
+
+/* Message */
+.message {
+    font-weight: bold;
+    color: #222831;
+    min-height: 20px;
+}
+
+.message.gagne {
+    color: #1e8449;
+}
+
+.message.perdu {
+    color: crimson;
+}
+
+/* La grille : 3 colonnes */
+.grille {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+/* Une case (c'est un bouton) */
+.case {
+    aspect-ratio: 1;
+    background-color: white;
+    color: #222831;
+    border: 2px solid #dddddd;
+    border-radius: 8px;
+    font-size: 40px;
+    font-weight: bold;
+    padding: 0;
+}
+
+.case:hover {
+    background-color: #e6f7f8;
+}
+
+.case:disabled {
+    cursor: default;
+}
+
+.case:disabled:hover {
+    background-color: white;
+}
+
+/* Couleur des symboles */
+.case.x {
+    color: #00adb5;
+}
+
+.case.o {
+    color: #e84545;
+}
+
+/* Les 3 cases gagnantes */
+.case.gagnante,
+.case.gagnante:disabled:hover {
+    background-color: #fff6d6;
+    border-color: #f9a826;
+}
+
+/* Scores */
+.scores {
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.scores p {
+    margin: 0;
+}
+
+.centre {
+    text-align: center;
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}

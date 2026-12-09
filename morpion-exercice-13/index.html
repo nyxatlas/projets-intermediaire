@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 13 - Morpion contre l'ordinateur</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+</div>
+
+<div class="contenu">
+
+<h1>Morpion contre l'ordinateur</h1>
+<p class="intro">Tu joues les <strong>X</strong>, l'ordinateur joue les <strong>O</strong>. Aligne 3 symboles pour gagner.</p>
+
+<!-- Choix de la difficulte -->
+<div class="options">
+<label for="difficulte">Difficulté :</label>
+<select id="difficulte">
+<option value="facile">Facile</option>
+<option value="normal" selected>Normal</option>
+</select>
+<button id="bouton-rejouer">Nouvelle partie</button>
+</div>
+
+<!-- Message : a qui de jouer / resultat -->
+<p id="message" class="message">À toi de jouer !</p>
+
+<!-- La grille : 9 cases creees par le JavaScript -->
+<div id="grille" class="grille"></div>
+
+<!-- Le tableau des scores -->
+<div class="scores">
+<p>Toi : <strong id="score-joueur">0</strong></p>
+<p>Égalités : <strong id="score-egalite">0</strong></p>
+<p>Ordinateur : <strong id="score-ordi">0</strong></p>
+</div>
+<p class="centre"><button id="bouton-reset" class="gris">Remettre les scores à zéro</button></p>
+
+</div>
+
+<div class="pied">
+<p>Exercice 13 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

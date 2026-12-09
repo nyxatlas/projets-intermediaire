@@ -10,6 +10,7 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 | [quiz-exercice-10](./quiz-exercice-10) | 10e site : un quiz de 8 questions (HTML, CSS, JS, SQL) avec chrono, correction et meilleur score | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/quiz-exercice-10/) |
 | [meteo-exercice-11](./meteo-exercice-11) | 11e site : une appli météo qui interroge une vraie API (météo actuelle + 5 jours) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/meteo-exercice-11/) |
 | [memory-exercice-12](./memory-exercice-12) | 12e site : un jeu de memory (8 paires, cartes qui se retournent en 3D, coups, chrono et record) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/memory-exercice-12/) |
+| [morpion-exercice-13](./morpion-exercice-13) | 13e site : un morpion contre l'ordinateur (2 difficultés, ligne gagnante, scores enregistrés) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/morpion-exercice-13/) |
 
 ## Ce que j'ai appris
 
@@ -52,6 +53,15 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 - Retarder une action avec `setTimeout()` et l'annuler avec `clearTimeout()`
 - Bloquer les clics pendant une animation avec une variable `bloque`
 - Sortir tôt d'une fonction avec `return` quand un clic doit être ignoré
+
+**Exercice 13**
+- Représenter le plateau avec un tableau de 9 cases et les 8 lignes gagnantes avec un tableau de tableaux
+- Parcourir un tableau avec une boucle `for...of`
+- Transformer et filtrer avec `map()`, `filter()` et chercher avec `indexOf()`
+- Programmer une petite intelligence pour l'ordinateur : gagner, sinon bloquer, sinon prendre le centre, puis un coin
+- Lire un menu déroulant (`select`) et réagir à l'événement `change`
+- Séparer la logique du jeu (le tableau) et l'affichage (les boutons)
+- Enregistrer un objet de scores avec `localStorage` et `JSON.stringify()` / `JSON.parse()`
 
 ---
 Auteur : Théo Dorival (nyxatlas)

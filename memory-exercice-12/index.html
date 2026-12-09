@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 12 - Jeu de memory</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+</div>
+
+<div class="contenu">
+
+<h1>Jeu de memory</h1>
+<p class="intro">Retourne deux cartes à la fois et retrouve les 8 paires le plus vite possible.</p>
+
+<!-- Les compteurs du jeu -->
+<div class="infos">
+<p>Coups : <strong id="coups">0</strong></p>
+<p>Paires : <strong id="paires">0</strong> / 8</p>
+<p>Temps : <strong id="temps">0 s</strong></p>
+<button id="bouton-recommencer">Recommencer</button>
+</div>
+
+<!-- Le plateau est rempli par le JavaScript -->
+<div id="plateau" class="plateau"></div>
+
+<!-- Message de victoire (cache au debut) -->
+<div id="victoire" class="victoire cache">
+<p class="titre-victoire">Bravo, tu as gagné !</p>
+<p id="resume"></p>
+<p id="record" class="petit-texte"></p>
+</div>
+
+</div>
+
+<div class="pied">
+<p>Exercice 12 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

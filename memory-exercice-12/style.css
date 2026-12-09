@@ -1,0 +1,194 @@
+/* Exercice 12 - Style du jeu de memory */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete */
+.entete {
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+/* Contenu */
+.contenu {
+    max-width: 520px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #222831;
+    font-size: 28px;
+}
+
+.intro {
+    color: #888888;
+}
+
+/* Barre d'infos */
+.infos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.infos p {
+    margin: 0;
+}
+
+button {
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #007d83;
+}
+
+/* Le plateau : une grille de 4 colonnes */
+.plateau {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Une carte : on utilise la 3D pour la faire tourner */
+.carte {
+    aspect-ratio: 1;          /* carree */
+    perspective: 600px;
+    cursor: pointer;
+}
+
+.interieur {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.4s;
+    transform-style: preserve-3d;
+}
+
+/* Quand la carte a la classe "retournee", elle fait un demi-tour */
+.carte.retournee .interieur {
+    transform: rotateY(180deg);
+}
+
+/* Les deux faces sont l'une sur l'autre */
+.face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;   /* on ne voit pas le dos d'une face */
+}
+
+/* Le dos de la carte (ce qu'on voit au debut) */
+.dos {
+    background-color: #222831;
+    color: #00adb5;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.carte:hover .dos {
+    background-color: #2f3640;
+}
+
+/* Le devant de la carte (l'emoji) */
+.devant {
+    background-color: white;
+    border: 2px solid #00adb5;
+    font-size: 34px;
+    transform: rotateY(180deg);
+    box-sizing: border-box;
+}
+
+/* Une paire trouvee devient verte */
+.carte.trouvee .devant {
+    border-color: #2ecc71;
+    background-color: #e3f8ec;
+}
+
+.carte.trouvee {
+    cursor: default;
+}
+
+/* Message de victoire */
+.victoire {
+    margin-top: 20px;
+    background-color: white;
+    border: 1px solid #2ecc71;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+}
+
+.victoire p {
+    margin: 5px 0;
+}
+
+.titre-victoire {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1e8449;
+}
+
+.petit-texte {
+    font-size: 13px;
+    color: #888888;
+}
+
+/* La classe "cache" rend un element invisible */
+.cache {
+    display: none;
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+/* Sur telephone : emojis un peu plus petits */
+@media (max-width: 450px) {
+    .plateau {
+        gap: 6px;
+    }
+
+    .devant {
+        font-size: 26px;
+    }
+}

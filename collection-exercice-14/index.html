@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 14 - Gestionnaire de collection</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+</div>
+
+<div class="contenu">
+
+<h1>Gestionnaire de collection de cartes</h1>
+<p class="intro">Ajoute, modifie, supprime et trie tes cartes. La collection est gardée dans le navigateur.</p>
+
+<!-- Le formulaire sert a ajouter ET a modifier une carte -->
+<form id="formulaire" class="formulaire">
+<h2 id="titre-formulaire">Ajouter une carte</h2>
+<div class="champs">
+<label>Nom
+<input type="text" id="nom" required maxlength="40">
+</label>
+<label>Extension
+<input type="text" id="extension" required maxlength="10" placeholder="ex. OP-09">
+</label>
+<label>Rareté
+<select id="rarete">
+<option value="C">C (commune)</option>
+<option value="UC">UC (peu commune)</option>
+<option value="R">R (rare)</option>
+<option value="SR">SR (super rare)</option>
+<option value="SEC">SEC (secrète)</option>
+<option value="L">L (leader)</option>
+</select>
+</label>
+<label>Quantité
+<input type="number" id="quantite" required min="1" max="99" value="1">
+</label>
+<label>Prix unitaire (€)
+<input type="number" id="prix" required min="0" step="0.01" value="0">
+</label>
+</div>
+<p id="erreur" class="erreur"></p>
+<div class="boutons">
+<button type="submit" id="bouton-valider">Ajouter</button>
+<button type="button" id="bouton-annuler" class="gris cache">Annuler</button>
+</div>
+</form>
+
+<!-- Recherche, filtre et export -->
+<div class="outils">
+<input type="search" id="recherche" placeholder="Rechercher un nom ou une extension">
+<select id="filtre-rarete">
+<option value="toutes">Toutes les raretés</option>
+<option value="C">C</option>
+<option value="UC">UC</option>
+<option value="R">R</option>
+<option value="SR">SR</option>
+<option value="SEC">SEC</option>
+<option value="L">L</option>
+</select>
+<button type="button" id="bouton-export" class="gris">Exporter en CSV</button>
+</div>
+
+<!-- Le tableau : cliquer sur un titre de colonne pour trier -->
+<div class="tableau-conteneur">
+<table>
+<thead>
+<tr>
+<th data-colonne="nom">Nom</th>
+<th data-colonne="extension">Extension</th>
+<th data-colonne="rarete">Rareté</th>
+<th data-colonne="quantite">Qté</th>
+<th data-colonne="prix">Prix</th>
+<th data-colonne="total">Total</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="lignes"></tbody>
+</table>
+</div>
+<p id="vide" class="vide">Aucune carte pour l'instant.</p>
+
+<!-- Les statistiques -->
+<div class="stats">
+<p>Cartes différentes : <strong id="stat-differentes">0</strong></p>
+<p>Cartes en tout : <strong id="stat-total">0</strong></p>
+<p>Valeur : <strong id="stat-valeur">0,00 €</strong></p>
+</div>
+
+</div>
+
+<div class="pied">
+<p>Exercice 14 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

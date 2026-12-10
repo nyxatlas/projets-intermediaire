@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 15 - Calculatrice</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+</div>
+
+<div class="contenu">
+
+<h1>Calculatrice</h1>
+<p class="intro">Utilise la souris ou le clavier (chiffres, + - * /, Entrée, Retour arrière, Échap).</p>
+
+<div class="calculatrice">
+<!-- L'ecran : le calcul en cours en haut, le nombre tape en bas -->
+<div class="ecran">
+<p id="calcul" class="calcul"></p>
+<p id="affichage" class="affichage">0</p>
+</div>
+
+<!-- Les touches : un seul ecouteur sur le parent (delegation) -->
+<div id="touches" class="touches">
+<button data-action="effacer" class="fonction">C</button>
+<button data-action="retour" class="fonction">⌫</button>
+<button data-action="pourcent" class="fonction">%</button>
+<button data-operateur="/" class="operateur">÷</button>
+
+<button data-chiffre="7">7</button>
+<button data-chiffre="8">8</button>
+<button data-chiffre="9">9</button>
+<button data-operateur="*" class="operateur">×</button>
+
+<button data-chiffre="4">4</button>
+<button data-chiffre="5">5</button>
+<button data-chiffre="6">6</button>
+<button data-operateur="-" class="operateur">−</button>
+
+<button data-chiffre="1">1</button>
+<button data-chiffre="2">2</button>
+<button data-chiffre="3">3</button>
+<button data-operateur="+" class="operateur">+</button>
+
+<button data-action="signe">±</button>
+<button data-chiffre="0">0</button>
+<button data-action="virgule">,</button>
+<button data-action="egal" class="egal">=</button>
+</div>
+</div>
+
+<!-- L'historique des calculs -->
+<div class="historique">
+<div class="titre-historique">
+<h2>Historique</h2>
+<button id="bouton-vider" class="gris">Vider</button>
+</div>
+<ul id="liste-historique"></ul>
+<p id="historique-vide" class="vide">Aucun calcul pour l'instant.</p>
+</div>
+
+</div>
+
+<div class="pied">
+<p>Exercice 15 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

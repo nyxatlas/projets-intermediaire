@@ -12,6 +12,7 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 | [memory-exercice-12](./memory-exercice-12) | 12e site : un jeu de memory (8 paires, cartes qui se retournent en 3D, coups, chrono et record) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/memory-exercice-12/) |
 | [morpion-exercice-13](./morpion-exercice-13) | 13e site : un morpion contre l'ordinateur (2 difficultés, ligne gagnante, scores enregistrés) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/morpion-exercice-13/) |
 | [collection-exercice-14](./collection-exercice-14) | 14e site : un gestionnaire de collection de cartes (ajouter, modifier, supprimer, rechercher, trier, exporter en CSV) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/collection-exercice-14/) |
+| [calculatrice-exercice-15](./calculatrice-exercice-15) | 15e site : une calculatrice utilisable à la souris et au clavier, avec historique des calculs | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/calculatrice-exercice-15/) |
 
 ## Ce que j'ai appris
 
@@ -75,6 +76,18 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 - Demander une confirmation avec `confirm()` avant de supprimer
 - Afficher des prix en euros avec `Intl.NumberFormat`
 - Créer et télécharger un fichier CSV avec `Blob` et `URL.createObjectURL()`
+
+**Exercice 15**
+- Garder tout l'état de l'application dans un seul objet (`etat`)
+- Calculer sans `eval()` (dangereux : il exécute n'importe quel texte comme du code), avec un `switch` / `case`
+- Mettre un seul écouteur sur le parent des touches (délégation d'événement) et retrouver le bouton cliqué avec `closest()`
+- Réagir au clavier avec l'événement `keydown` et `evenement.key`
+- Utiliser la même fonction pour la souris et le clavier
+- Corriger les erreurs d'arrondi des nombres à virgule (`0.1 + 0.2`) avec `Math.round()`
+- Gérer les cas spéciaux : division par zéro, nombres trop longs (`toExponential()`)
+- Manipuler du texte avec `slice()`, `startsWith()`, `includes()` et `replace()`
+- Ajouter au début d'un tableau avec `unshift()` et garder les 10 derniers éléments avec `slice()`
+- Activer ou désactiver une classe selon une condition avec `classList.toggle()`
 
 ---
 Auteur : Théo Dorival (nyxatlas)

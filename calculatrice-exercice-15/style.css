@@ -1,0 +1,194 @@
+/* Exercice 15 - Style de la calculatrice */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete */
+.entete {
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+/* Contenu */
+.contenu {
+    max-width: 360px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #222831;
+    font-size: 26px;
+}
+
+h2 {
+    color: #222831;
+    font-size: 17px;
+    margin: 0;
+}
+
+.intro {
+    color: #888888;
+    font-size: 14px;
+}
+
+/* La calculatrice */
+.calculatrice {
+    background-color: #222831;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.ecran {
+    background-color: #393e46;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    text-align: right;
+}
+
+.calcul {
+    color: #aaaaaa;
+    font-size: 14px;
+    min-height: 18px;
+    margin: 0;
+}
+
+.affichage {
+    color: white;
+    font-size: 32px;
+    margin: 5px 0 0;
+    overflow-wrap: anywhere;
+}
+
+/* 4 colonnes de touches */
+.touches {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.touches button {
+    background-color: #eeeeee;
+    color: #222831;
+    border: none;
+    border-radius: 8px;
+    padding: 15px 0;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.touches button:hover {
+    background-color: #dddddd;
+}
+
+/* Effet quand on appuie (souris ou clavier) */
+.touches button:active,
+.touches button.appuye {
+    transform: scale(0.94);
+}
+
+.touches .fonction {
+    background-color: #aaaaaa;
+}
+
+.touches .fonction:hover {
+    background-color: #999999;
+}
+
+.touches .operateur,
+.touches .egal {
+    background-color: #00adb5;
+    color: white;
+}
+
+.touches .operateur:hover,
+.touches .egal:hover {
+    background-color: #007d83;
+}
+
+/* Operateur choisi : contour visible */
+.touches .operateur.actif {
+    outline: 3px solid white;
+}
+
+/* Historique */
+.historique {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 12px 15px;
+    margin-top: 20px;
+}
+
+.titre-historique {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.historique ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+
+.historique li {
+    padding: 6px 0;
+    border-bottom: 1px solid #eeeeee;
+    text-align: right;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.historique li:hover {
+    color: #00adb5;
+}
+
+.historique li strong {
+    color: #222831;
+}
+
+button.gris {
+    background-color: #888888;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+button.gris:hover {
+    background-color: #666666;
+}
+
+.vide {
+    color: #888888;
+    font-size: 14px;
+    margin: 10px 0 0;
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 17 - Tableau Kanban</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+</div>
+
+<div class="contenu">
+
+<h1>Tableau Kanban</h1>
+<p class="intro">Glisse les cartes d'une colonne à l'autre (ou utilise les flèches). Double-clique sur un texte pour le modifier.</p>
+
+<form id="formulaire" class="formulaire">
+<input type="text" id="nouvelle-tache" placeholder="Nouvelle tâche" maxlength="80" required>
+<select id="priorite">
+<option value="basse">Priorité basse</option>
+<option value="moyenne" selected>Priorité moyenne</option>
+<option value="haute">Priorité haute</option>
+</select>
+<button type="submit">Ajouter</button>
+</form>
+
+<!-- Les 3 colonnes : data-colonne sert a savoir ou deposer la carte -->
+<div class="tableau">
+<section class="colonne" data-colonne="afaire">
+<h2>À faire <span class="compteur" id="compteur-afaire">0</span></h2>
+<div class="cartes" id="cartes-afaire"></div>
+</section>
+<section class="colonne" data-colonne="encours">
+<h2>En cours <span class="compteur" id="compteur-encours">0</span></h2>
+<div class="cartes" id="cartes-encours"></div>
+</section>
+<section class="colonne" data-colonne="termine">
+<h2>Terminé <span class="compteur" id="compteur-termine">0</span></h2>
+<div class="cartes" id="cartes-termine"></div>
+</section>
+</div>
+
+<p class="centre"><button id="bouton-vider" class="gris">Supprimer les tâches terminées</button></p>
+
+</div>
+
+<div class="pied">
+<p>Exercice 17 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

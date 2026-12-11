@@ -14,6 +14,7 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 | [collection-exercice-14](./collection-exercice-14) | 14e site : un gestionnaire de collection de cartes (ajouter, modifier, supprimer, rechercher, trier, exporter en CSV) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/collection-exercice-14/) |
 | [calculatrice-exercice-15](./calculatrice-exercice-15) | 15e site : une calculatrice utilisable à la souris et au clavier, avec historique des calculs | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/calculatrice-exercice-15/) |
 | [inscription-exercice-16](./inscription-exercice-16) | 16e site : un formulaire d'inscription vérifié pendant la frappe (regex, âge minimum, solidité du mot de passe) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/inscription-exercice-16/) |
+| [kanban-exercice-17](./kanban-exercice-17) | 17e site : un tableau Kanban (À faire / En cours / Terminé) avec glisser-déposer, priorités et modification au double-clic | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/kanban-exercice-17/) |
 
 ## Ce que j'ai appris
 
@@ -101,6 +102,17 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 - Afficher / cacher un mot de passe en changeant `type` entre `password` et `text`
 - Activer le bouton seulement quand tout est valide (`disabled`) et signaler les erreurs aux lecteurs d'écran (`aria-invalid`)
 - Comprendre que la vérification en JavaScript ne suffit pas : le serveur doit tout revérifier
+
+**Exercice 17**
+- Faire un glisser-déposer avec l'API Drag and Drop : `draggable`, événements `dragstart`, `dragover`, `dragleave`, `drop` et `dragend`
+- Autoriser le dépôt dans une zone avec `preventDefault()` dans `dragover`
+- Transporter l'identifiant de la carte pendant le glisser avec `dataTransfer.setData()` / `getData()`
+- Prévoir une autre façon de déplacer les cartes (boutons flèches) pour le clavier et les écrans tactiles
+- Modifier un texte directement dans la page avec `contenteditable`, valider avec Entrée et annuler avec Échap
+- Réagir à la perte du focus avec l'événement `blur` et un écouteur qui ne sert qu'une fois (`{ once: true }`)
+- Enchaîner `filter()` puis `sort()` pour afficher chaque colonne triée par priorité
+- Ajouter plusieurs éléments d'un coup avec `append()`
+- Passer les colonnes l'une sous l'autre sur téléphone avec une media query
 
 ---
 Auteur : Théo Dorival (nyxatlas)

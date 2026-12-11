@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 16 - Formulaire d'inscription</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+</div>
+
+<div class="contenu">
+
+<h1>Formulaire d'inscription</h1>
+<p class="intro">Chaque champ est vérifié pendant la frappe. Le bouton s'active quand tout est correct.</p>
+
+<!-- novalidate : on fait nous-memes la verification en JavaScript -->
+<form id="formulaire" class="formulaire" novalidate>
+
+<div class="champ">
+<label for="pseudo">Pseudo</label>
+<input type="text" id="pseudo" autocomplete="username">
+<p class="aide" id="aide-pseudo">3 à 16 caractères : lettres, chiffres, - ou _</p>
+</div>
+
+<div class="champ">
+<label for="email">Adresse e-mail</label>
+<input type="email" id="email" autocomplete="email">
+<p class="aide" id="aide-email">Exemple : prenom@exemple.fr</p>
+</div>
+
+<div class="champ">
+<label for="telephone">Téléphone (facultatif)</label>
+<input type="tel" id="telephone" autocomplete="tel">
+<p class="aide" id="aide-telephone">Numéro français : 06 12 34 56 78</p>
+</div>
+
+<div class="champ">
+<label for="naissance">Date de naissance</label>
+<input type="date" id="naissance">
+<p class="aide" id="aide-naissance">Il faut avoir au moins 15 ans</p>
+</div>
+
+<div class="champ">
+<label for="mdp">Mot de passe</label>
+<div class="mdp-ligne">
+<input type="password" id="mdp" autocomplete="new-password">
+<button type="button" id="bouton-voir" class="petit">Afficher</button>
+</div>
+<div class="jauge"><div id="jauge-barre" class="jauge-barre"></div></div>
+<ul class="regles" id="regles">
+<li data-regle="longueur">Au moins 8 caractères</li>
+<li data-regle="minuscule">Une minuscule</li>
+<li data-regle="majuscule">Une majuscule</li>
+<li data-regle="chiffre">Un chiffre</li>
+<li data-regle="special">Un caractère spécial (!?@#…)</li>
+</ul>
+</div>
+
+<div class="champ">
+<label for="confirmation">Confirmer le mot de passe</label>
+<input type="password" id="confirmation" autocomplete="new-password">
+<p class="aide" id="aide-confirmation">Retape le même mot de passe</p>
+</div>
+
+<div class="champ case">
+<input type="checkbox" id="conditions">
+<label for="conditions">J'accepte les conditions d'utilisation</label>
+</div>
+
+<button type="submit" id="bouton-envoyer" disabled>Créer mon compte</button>
+</form>
+
+<!-- Recapitulatif apres l'envoi (le mot de passe n'est jamais affiche) -->
+<div id="resultat" class="resultat cache">
+<h2>Compte créé (simulation)</h2>
+<ul id="recap"></ul>
+<p class="note">Rien n'est envoyé ni enregistré : c'est un exercice. Sur un vrai site, le serveur (PHP par exemple) doit refaire toutes ces vérifications, car le JavaScript peut être désactivé ou contourné.</p>
+<button type="button" id="bouton-recommencer">Recommencer</button>
+</div>
+
+</div>
+
+<div class="pied">
+<p>Exercice 16 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

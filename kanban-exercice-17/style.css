@@ -1,0 +1,237 @@
+/* Exercice 17 - Style du tableau Kanban */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete */
+.entete {
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+/* Contenu */
+.contenu {
+    max-width: 960px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #222831;
+    font-size: 26px;
+}
+
+.intro {
+    color: #888888;
+    font-size: 14px;
+}
+
+/* Formulaire d'ajout */
+.formulaire {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.formulaire input {
+    flex: 1;
+    min-width: 200px;
+}
+
+input,
+select {
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+button {
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #007d83;
+}
+
+button.gris {
+    background-color: #888888;
+    font-size: 13px;
+}
+
+button.gris:hover {
+    background-color: #666666;
+}
+
+/* Les 3 colonnes cote a cote */
+.tableau {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.colonne {
+    background-color: #e4e7eb;
+    border-radius: 8px;
+    padding: 10px;
+    min-height: 250px;
+    border: 2px dashed transparent;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+/* La colonne survolee pendant un glisser */
+.colonne.survol {
+    background-color: #d4f1f2;
+    border-color: #00adb5;
+}
+
+.colonne h2 {
+    font-size: 16px;
+    color: #222831;
+    margin: 0 0 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.compteur {
+    background-color: #222831;
+    color: white;
+    border-radius: 10px;
+    padding: 0 8px;
+    font-size: 13px;
+}
+
+.cartes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 200px;
+}
+
+/* Une carte */
+.carte {
+    background-color: white;
+    border-radius: 6px;
+    padding: 8px 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+    border-left: 4px solid #aaaaaa;
+    cursor: grab;
+    font-size: 14px;
+}
+
+.carte.basse {
+    border-left-color: #1e8449;
+}
+
+.carte.moyenne {
+    border-left-color: #f9a826;
+}
+
+.carte.haute {
+    border-left-color: crimson;
+}
+
+/* La carte en train d'etre deplacee */
+.carte.deplacee {
+    opacity: 0.4;
+}
+
+.texte {
+    margin: 0 0 6px;
+    overflow-wrap: anywhere;
+}
+
+/* Texte en cours de modification */
+.texte[contenteditable="true"] {
+    outline: 2px solid #00adb5;
+    border-radius: 3px;
+    padding: 2px;
+    cursor: text;
+}
+
+.carte.termine .texte {
+    text-decoration: line-through;
+    color: #888888;
+}
+
+.bas-carte {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.etiquette {
+    font-size: 11px;
+    color: #888888;
+}
+
+.actions button {
+    background-color: transparent;
+    color: #555555;
+    padding: 2px 6px;
+    font-size: 13px;
+}
+
+.actions button:hover {
+    background-color: #eeeeee;
+}
+
+.actions button:disabled {
+    visibility: hidden;
+}
+
+.actions .supprimer:hover {
+    color: crimson;
+}
+
+.centre {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Sur telephone : les colonnes l'une sous l'autre */
+@media (max-width: 700px) {
+    .tableau {
+        grid-template-columns: 1fr;
+    }
+
+    .colonne {
+        min-height: 120px;
+    }
+
+    .cartes {
+        min-height: 60px;
+    }
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}

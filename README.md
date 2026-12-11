@@ -13,6 +13,7 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 | [morpion-exercice-13](./morpion-exercice-13) | 13e site : un morpion contre l'ordinateur (2 difficultés, ligne gagnante, scores enregistrés) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/morpion-exercice-13/) |
 | [collection-exercice-14](./collection-exercice-14) | 14e site : un gestionnaire de collection de cartes (ajouter, modifier, supprimer, rechercher, trier, exporter en CSV) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/collection-exercice-14/) |
 | [calculatrice-exercice-15](./calculatrice-exercice-15) | 15e site : une calculatrice utilisable à la souris et au clavier, avec historique des calculs | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/calculatrice-exercice-15/) |
+| [inscription-exercice-16](./inscription-exercice-16) | 16e site : un formulaire d'inscription vérifié pendant la frappe (regex, âge minimum, solidité du mot de passe) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/inscription-exercice-16/) |
 
 ## Ce que j'ai appris
 
@@ -88,6 +89,18 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 - Manipuler du texte avec `slice()`, `startsWith()`, `includes()` et `replace()`
 - Ajouter au début d'un tableau avec `unshift()` et garder les 10 derniers éléments avec `slice()`
 - Activer ou désactiver une classe selon une condition avec `classList.toggle()`
+
+**Exercice 16**
+- Vérifier la forme d'un texte avec une expression régulière (regex) et `test()` : pseudo, e-mail, téléphone français
+- Nettoyer une saisie avec une regex et `replace()` (espaces, points, tirets)
+- Vérifier chaque champ pendant la frappe avec l'événement `input`
+- Ranger les fonctions de vérification dans un objet, une par champ
+- Vérifier que toutes les règles sont respectées avec `every()`, et parcourir un objet avec `Object.keys()`, `Object.values()` et `Object.entries()`
+- Calculer un âge à partir d'une date de naissance (`getFullYear()`, `getMonth()`, `getDate()`)
+- Afficher une jauge de solidité du mot de passe et cocher les règles respectées
+- Afficher / cacher un mot de passe en changeant `type` entre `password` et `text`
+- Activer le bouton seulement quand tout est valide (`disabled`) et signaler les erreurs aux lecteurs d'écran (`aria-invalid`)
+- Comprendre que la vérification en JavaScript ne suffit pas : le serveur doit tout revérifier
 
 ---
 Auteur : Théo Dorival (nyxatlas)

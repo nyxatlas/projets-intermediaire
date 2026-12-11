@@ -1,0 +1,227 @@
+/* Exercice 16 - Style du formulaire d'inscription */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete */
+.entete {
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+/* Contenu */
+.contenu {
+    max-width: 460px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #222831;
+    font-size: 26px;
+}
+
+h2 {
+    color: #1e8449;
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.intro {
+    color: #888888;
+    font-size: 14px;
+}
+
+/* Formulaire */
+.formulaire,
+.resultat {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.champ {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="password"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 2px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+input:focus {
+    outline: none;
+    border-color: #00adb5;
+}
+
+/* Etat du champ : vert si correct, rouge si erreur */
+input.valide {
+    border-color: #1e8449;
+}
+
+input.invalide {
+    border-color: crimson;
+}
+
+.aide {
+    font-size: 12px;
+    color: #888888;
+    margin: 4px 0 0;
+}
+
+.aide.erreur {
+    color: crimson;
+}
+
+.aide.ok {
+    color: #1e8449;
+}
+
+/* Case a cocher */
+.champ.case {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.champ.case label {
+    margin: 0;
+    font-weight: normal;
+}
+
+/* Mot de passe + bouton Afficher */
+.mdp-ligne {
+    display: flex;
+    gap: 6px;
+}
+
+/* Jauge de solidite */
+.jauge {
+    height: 6px;
+    background-color: #eeeeee;
+    border-radius: 3px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.jauge-barre {
+    height: 100%;
+    width: 0;
+    transition: width 0.3s, background-color 0.3s;
+}
+
+.regles {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0;
+    font-size: 12px;
+    color: #888888;
+}
+
+.regles li::before {
+    content: "✗ ";
+    color: crimson;
+}
+
+.regles li.ok {
+    color: #1e8449;
+}
+
+.regles li.ok::before {
+    content: "✓ ";
+    color: #1e8449;
+}
+
+/* Boutons */
+button {
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 16px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #007d83;
+}
+
+button:disabled {
+    background-color: #bbbbbb;
+    cursor: not-allowed;
+}
+
+button.petit {
+    padding: 6px 10px;
+    font-size: 12px;
+    background-color: #888888;
+    white-space: nowrap;
+}
+
+button.petit:hover {
+    background-color: #666666;
+}
+
+#bouton-envoyer {
+    width: 100%;
+}
+
+/* Resultat */
+.resultat ul {
+    padding-left: 20px;
+    font-size: 14px;
+}
+
+.note {
+    font-size: 12px;
+    color: #888888;
+    background-color: #f7f7f7;
+    border-left: 3px solid #00adb5;
+    padding: 8px 10px;
+}
+
+.cache {
+    display: none;
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}

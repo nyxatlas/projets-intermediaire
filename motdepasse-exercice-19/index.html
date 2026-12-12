@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 19 - Générateur de mots de passe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+</div>
+
+<div class="contenu">
+
+<h1>Générateur de mots de passe</h1>
+<p class="intro">Les mots de passe sont créés dans ton navigateur et ne sont envoyés nulle part.</p>
+
+<!-- Le resultat -->
+<div class="resultat">
+<output id="mot-de-passe" class="mot-de-passe" aria-live="polite"></output>
+<div class="boutons-resultat">
+<button id="bouton-copier">Copier</button>
+<button id="bouton-generer" class="gris">Nouveau</button>
+</div>
+</div>
+
+<!-- Jauge de solidite -->
+<div class="solidite">
+<div class="jauge"><div id="jauge-barre" class="jauge-barre"></div></div>
+<p><strong id="niveau">-</strong> · <span id="entropie">0</span> bits d'entropie</p>
+</div>
+
+<!-- Les reglages -->
+<div class="reglages">
+<label for="longueur">Longueur : <strong id="valeur-longueur">16</strong> caractères</label>
+<input type="range" id="longueur" min="6" max="64" value="16">
+
+<div class="cases">
+<label><input type="checkbox" id="minuscules" checked> Minuscules (a-z)</label>
+<label><input type="checkbox" id="majuscules" checked> Majuscules (A-Z)</label>
+<label><input type="checkbox" id="chiffres" checked> Chiffres (0-9)</label>
+<label><input type="checkbox" id="symboles" checked> Symboles (!@#…)</label>
+<label><input type="checkbox" id="sans-ambigus"> Sans caractères qui se ressemblent (0 O l 1 I)</label>
+</div>
+<p id="erreur" class="erreur"></p>
+</div>
+
+<!-- Historique (en memoire seulement) -->
+<div class="historique">
+<h2>Derniers mots de passe</h2>
+<ul id="liste-historique"></ul>
+<p class="note">L'historique disparaît quand tu fermes la page : un mot de passe ne doit jamais être enregistré en clair.</p>
+</div>
+
+</div>
+
+<div class="pied">
+<p>Exercice 19 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

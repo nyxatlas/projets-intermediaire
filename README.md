@@ -15,6 +15,7 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 | [calculatrice-exercice-15](./calculatrice-exercice-15) | 15e site : une calculatrice utilisable à la souris et au clavier, avec historique des calculs | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/calculatrice-exercice-15/) |
 | [inscription-exercice-16](./inscription-exercice-16) | 16e site : un formulaire d'inscription vérifié pendant la frappe (regex, âge minimum, solidité du mot de passe) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/inscription-exercice-16/) |
 | [kanban-exercice-17](./kanban-exercice-17) | 17e site : un tableau Kanban (À faire / En cours / Terminé) avec glisser-déposer, priorités et modification au double-clic | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/kanban-exercice-17/) |
+| [snake-exercice-18](./snake-exercice-18) | 18e site : le jeu Snake dessiné dans un canvas (clavier, manette tactile, pause, vitesse qui augmente, record) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/snake-exercice-18/) |
 
 ## Ce que j'ai appris
 
@@ -113,6 +114,18 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 - Enchaîner `filter()` puis `sort()` pour afficher chaque colonne triée par priorité
 - Ajouter plusieurs éléments d'un coup avec `append()`
 - Passer les colonnes l'une sous l'autre sur téléphone avec une media query
+
+**Exercice 18**
+- Dessiner dans un `canvas` avec `getContext("2d")` : rectangles (`fillRect`), lignes (`moveTo`, `lineTo`, `stroke`) et cercles (`arc`)
+- Écrire une boucle de jeu : déplacer, vérifier les collisions, redessiner, puis relancer avec `setTimeout()`
+- Utiliser `setTimeout()` plutôt que `setInterval()` pour changer la vitesse à chaque tour
+- Représenter le serpent par un tableau de cases : `unshift()` ajoute la tête, `pop()` retire la queue
+- Détecter les collisions avec les murs et avec le serpent lui-même grâce à `some()`
+- Placer la pomme au hasard sur une case libre avec une boucle `do...while`
+- Empêcher le demi-tour en comparant la nouvelle direction à l'inverse de l'actuelle
+- Diriger au clavier (flèches et ZQSD) avec un objet de correspondance, et bloquer le défilement de la page avec `preventDefault()`
+- Mettre le jeu en pause quand on change d'onglet avec l'événement `visibilitychange`
+- Afficher la manette tactile seulement sur téléphone avec la media query `(hover: hover) and (pointer: fine)`
 
 ---
 Auteur : Théo Dorival (nyxatlas)

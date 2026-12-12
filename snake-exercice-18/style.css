@@ -1,0 +1,144 @@
+/* Exercice 18 - Style du jeu Snake */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete */
+.entete {
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+/* Contenu */
+.contenu {
+    max-width: 440px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #222831;
+    font-size: 26px;
+}
+
+.intro {
+    color: #888888;
+    font-size: 14px;
+}
+
+.scores {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+}
+
+.scores p {
+    margin: 0 0 10px;
+}
+
+/* Zone de jeu */
+.zone-jeu {
+    position: relative;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background-color: #222831;
+    border-radius: 8px;
+}
+
+/* Message par-dessus le canvas */
+.message {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(34, 40, 49, 0.8);
+    border-radius: 8px;
+    color: white;
+}
+
+.message p {
+    font-size: 20px;
+    margin: 0 0 15px;
+    text-align: center;
+}
+
+.cache {
+    display: none;
+}
+
+button {
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #007d83;
+}
+
+/* Manette tactile */
+.manette {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin-top: 15px;
+}
+
+.manette div {
+    display: flex;
+    gap: 6px;
+}
+
+.manette button {
+    width: 56px;
+    height: 48px;
+    padding: 0;
+    font-size: 18px;
+    background-color: #393e46;
+}
+
+.manette button:hover {
+    background-color: #222831;
+}
+
+/* Sur ordinateur, la manette n'est pas utile */
+@media (hover: hover) and (pointer: fine) {
+    .manette {
+        display: none;
+    }
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}

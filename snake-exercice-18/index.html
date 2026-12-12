@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 18 - Snake</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+</div>
+
+<div class="contenu">
+
+<h1>Snake</h1>
+<p class="intro">Flèches ou Z Q S D pour diriger le serpent, Espace pour mettre en pause.</p>
+
+<div class="scores">
+<p>Score : <strong id="score">0</strong></p>
+<p>Record : <strong id="record">0</strong></p>
+</div>
+
+<!-- Le canvas : une zone de dessin de 400 x 400 pixels -->
+<div class="zone-jeu">
+<canvas id="jeu" width="400" height="400"></canvas>
+<div id="message" class="message">
+<p id="message-texte">Prêt ?</p>
+<button id="bouton-jouer">Jouer</button>
+</div>
+</div>
+
+<!-- Boutons pour jouer sur telephone -->
+<div class="manette">
+<button data-direction="haut" aria-label="Haut">▲</button>
+<div>
+<button data-direction="gauche" aria-label="Gauche">◀</button>
+<button data-direction="bas" aria-label="Bas">▼</button>
+<button data-direction="droite" aria-label="Droite">▶</button>
+</div>
+</div>
+
+</div>
+
+<div class="pied">
+<p>Exercice 18 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

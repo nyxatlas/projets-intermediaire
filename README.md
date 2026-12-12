@@ -16,6 +16,7 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 | [inscription-exercice-16](./inscription-exercice-16) | 16e site : un formulaire d'inscription vérifié pendant la frappe (regex, âge minimum, solidité du mot de passe) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/inscription-exercice-16/) |
 | [kanban-exercice-17](./kanban-exercice-17) | 17e site : un tableau Kanban (À faire / En cours / Terminé) avec glisser-déposer, priorités et modification au double-clic | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/kanban-exercice-17/) |
 | [snake-exercice-18](./snake-exercice-18) | 18e site : le jeu Snake dessiné dans un canvas (clavier, manette tactile, pause, vitesse qui augmente, record) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/snake-exercice-18/) |
+| [motdepasse-exercice-19](./motdepasse-exercice-19) | 19e site : un générateur de mots de passe sécurisé (hasard cryptographique, réglages, entropie, copie en un clic) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/motdepasse-exercice-19/) |
 
 ## Ce que j'ai appris
 
@@ -126,6 +127,17 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 - Diriger au clavier (flèches et ZQSD) avec un objet de correspondance, et bloquer le défilement de la page avec `preventDefault()`
 - Mettre le jeu en pause quand on change d'onglet avec l'événement `visibilitychange`
 - Afficher la manette tactile seulement sur téléphone avec la media query `(hover: hover) and (pointer: fine)`
+
+**Exercice 19**
+- Comprendre pourquoi `Math.random()` ne convient pas à la sécurité, et utiliser `crypto.getRandomValues()` avec un `Uint32Array`
+- Éviter le biais du modulo en rejetant les valeurs de la dernière tranche (boucle `do...while`)
+- Garantir au moins un caractère de chaque type coché, puis mélanger avec Fisher-Yates
+- Échanger deux cases d'un tableau en une ligne avec la déstructuration `[a, b] = [b, a]`
+- Transformer un texte en tableau de caractères avec `[...texte]`, filtrer puis recoller avec `join()`
+- Calculer l'entropie d'un mot de passe avec `Math.log2()` et l'afficher sous forme de jauge
+- Lire un curseur (`input type="range"`) en direct avec l'événement `input`
+- Copier dans le presse-papiers avec `navigator.clipboard.writeText()`, `async` / `await` et un plan B si le navigateur refuse
+- Garder l'historique en mémoire seulement : un mot de passe ne doit jamais être stocké en clair
 
 ---
 Auteur : Théo Dorival (nyxatlas)

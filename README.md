@@ -18,6 +18,9 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 | [snake-exercice-18](./snake-exercice-18) | 18e site : le jeu Snake dessiné dans un canvas (clavier, manette tactile, pause, vitesse qui augmente, record) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/snake-exercice-18/) |
 | [motdepasse-exercice-19](./motdepasse-exercice-19) | 19e site : un générateur de mots de passe sécurisé (hasard cryptographique, réglages, entropie, copie en un clic) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/motdepasse-exercice-19/) |
 | [pomodoro-exercice-20](./pomodoro-exercice-20) | 20e site : un minuteur Pomodoro (travail / pauses, cercle de progression, son, notifications, sessions du jour) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/pomodoro-exercice-20/) |
+| [contact-php-exercice-21](./contact-php-exercice-21) | 21e site, premier en PHP : un formulaire de contact vérifié par le serveur (CSRF, anti-robot, XSS, Post/Redirect/Get) | PHP, HTML, CSS | [Code et lancement](./contact-php-exercice-21#readme) |
+
+Les exercices en PHP ne peuvent pas tourner sur GitHub Pages : leur dossier explique comment les lancer sur son ordinateur et liste les tests réalisés.
 
 ## Ce que j'ai appris
 
@@ -151,6 +154,17 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 - Remettre le compteur de sessions à zéro chaque jour en enregistrant la date avec le nombre
 - Garder une saisie entre un minimum et un maximum avec `Math.min()` et `Math.max()`
 - Cacher des réglages dans un bloc dépliable avec `details` et `summary`, sans JavaScript
+
+**Exercice 21 (PHP)**
+- Recevoir un formulaire côté serveur avec `$_SERVER["REQUEST_METHOD"]` et `$_POST`, et éviter les erreurs avec l'opérateur `??`
+- Ne jamais faire confiance au navigateur : tout revérifier en PHP (`trim()`, `mb_strlen()`, `filter_var()` avec `FILTER_VALIDATE_EMAIL`)
+- Accepter seulement les valeurs prévues avec une liste blanche (`array_key_exists()`)
+- Se protéger de la faille XSS en affichant les saisies avec `htmlspecialchars()`
+- Se protéger de la faille CSRF avec un jeton secret (`random_bytes()`, `bin2hex()`) rangé dans la session et comparé avec `hash_equals()`
+- Bloquer les robots avec un champ « pot de miel » invisible
+- Garder des informations d'une page à l'autre avec `session_start()` et `$_SESSION`
+- Éviter le double envoi avec la méthode Post/Redirect/Get : `header("Location: ...")` puis `exit`
+- Mélanger PHP et HTML avec `<?= ?>`, `if / endif` et `foreach / endforeach`
 
 ---
 Auteur : Théo Dorival (nyxatlas)

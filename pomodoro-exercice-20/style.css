@@ -1,0 +1,215 @@
+/* Exercice 20 - Style du minuteur Pomodoro */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete */
+.entete {
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+/* Contenu */
+.contenu {
+    max-width: 460px;
+    margin: 30px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #222831;
+    font-size: 26px;
+}
+
+.intro {
+    color: #888888;
+    font-size: 14px;
+}
+
+/* La couleur principale change selon le mode */
+body {
+    --couleur: #00adb5;
+}
+
+body.pause {
+    --couleur: #1e8449;
+}
+
+body.longue {
+    --couleur: #6c5ce7;
+}
+
+/* Modes */
+.modes {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin: 20px 0;
+}
+
+button {
+    background-color: var(--couleur);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 9px 16px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    filter: brightness(0.9);
+}
+
+button.gris {
+    background-color: #888888;
+}
+
+.mode {
+    background-color: #dddddd;
+    color: #333333;
+    font-size: 13px;
+}
+
+.mode.actif {
+    background-color: var(--couleur);
+    color: white;
+}
+
+/* Cadran */
+.cadran {
+    position: relative;
+    width: 240px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+svg {
+    display: block;
+    width: 100%;
+    /* Le cercle commence en haut et tourne dans le sens des aiguilles */
+    transform: rotate(-90deg);
+}
+
+circle {
+    fill: none;
+    stroke-width: 12;
+}
+
+.fond {
+    stroke: #dddddd;
+}
+
+.progression {
+    stroke: var(--couleur);
+    stroke-linecap: round;
+    transition: stroke-dashoffset 0.3s linear;
+}
+
+.temps {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.affichage {
+    font-size: 44px;
+    font-weight: bold;
+    color: #222831;
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+}
+
+.etiquette {
+    color: #888888;
+    margin: 4px 0 0;
+    font-size: 14px;
+}
+
+/* Commandes */
+.commandes {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.sessions {
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* Reglages */
+.reglages {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 10px 15px;
+    text-align: left;
+    font-size: 14px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.champs {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 12px 0;
+}
+
+.champs label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+}
+
+.champs input {
+    width: 90px;
+    padding: 6px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+.case {
+    display: block;
+    margin-top: 6px;
+}
+
+.case input {
+    accent-color: var(--couleur);
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}

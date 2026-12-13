@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 20 - Minuteur Pomodoro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+</div>
+
+<div class="contenu">
+
+<h1>Minuteur Pomodoro</h1>
+<p class="intro">25 minutes de travail, 5 minutes de pause. Après 4 sessions, une pause longue de 15 minutes.</p>
+
+<!-- Les 3 modes -->
+<div class="modes">
+<button data-mode="travail" class="mode actif">Travail</button>
+<button data-mode="pause" class="mode">Pause courte</button>
+<button data-mode="longue" class="mode">Pause longue</button>
+</div>
+
+<!-- Le cercle de progression en SVG -->
+<div class="cadran">
+<svg viewBox="0 0 220 220" aria-hidden="true">
+<circle class="fond" cx="110" cy="110" r="100"></circle>
+<circle id="progression" class="progression" cx="110" cy="110" r="100"></circle>
+</svg>
+<div class="temps">
+<p id="affichage" class="affichage">25:00</p>
+<p id="etiquette" class="etiquette">Travail</p>
+</div>
+</div>
+
+<div class="commandes">
+<button id="bouton-demarrer">Démarrer</button>
+<button id="bouton-reset" class="gris">Remettre à zéro</button>
+<button id="bouton-passer" class="gris">Passer</button>
+</div>
+
+<p class="sessions">Sessions de travail terminées aujourd'hui : <strong id="compteur">0</strong></p>
+
+<!-- Reglages -->
+<details class="reglages">
+<summary>Réglages</summary>
+<div class="champs">
+<label>Travail (min) <input type="number" id="duree-travail" min="1" max="90" value="25"></label>
+<label>Pause courte (min) <input type="number" id="duree-pause" min="1" max="30" value="5"></label>
+<label>Pause longue (min) <input type="number" id="duree-longue" min="1" max="60" value="15"></label>
+</div>
+<label class="case"><input type="checkbox" id="son" checked> Son à la fin</label>
+<label class="case"><input type="checkbox" id="notifications"> Notification du navigateur</label>
+</details>
+
+</div>
+
+<div class="pied">
+<p>Exercice 20 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

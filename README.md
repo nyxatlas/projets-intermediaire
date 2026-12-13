@@ -17,6 +17,7 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 | [kanban-exercice-17](./kanban-exercice-17) | 17e site : un tableau Kanban (À faire / En cours / Terminé) avec glisser-déposer, priorités et modification au double-clic | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/kanban-exercice-17/) |
 | [snake-exercice-18](./snake-exercice-18) | 18e site : le jeu Snake dessiné dans un canvas (clavier, manette tactile, pause, vitesse qui augmente, record) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/snake-exercice-18/) |
 | [motdepasse-exercice-19](./motdepasse-exercice-19) | 19e site : un générateur de mots de passe sécurisé (hasard cryptographique, réglages, entropie, copie en un clic) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/motdepasse-exercice-19/) |
+| [pomodoro-exercice-20](./pomodoro-exercice-20) | 20e site : un minuteur Pomodoro (travail / pauses, cercle de progression, son, notifications, sessions du jour) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/pomodoro-exercice-20/) |
 
 ## Ce que j'ai appris
 
@@ -138,6 +139,18 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 - Lire un curseur (`input type="range"`) en direct avec l'événement `input`
 - Copier dans le presse-papiers avec `navigator.clipboard.writeText()`, `async` / `await` et un plan B si le navigateur refuse
 - Garder l'historique en mémoire seulement : un mot de passe ne doit jamais être stocké en clair
+
+**Exercice 20**
+- Faire un minuteur précis en notant l'heure de fin avec `Date.now()` plutôt qu'en comptant les secondes (`setInterval` peut prendre du retard)
+- Formater un temps en `mm:ss` avec `padStart()`
+- Dessiner un cercle de progression en SVG avec `stroke-dasharray` et `stroke-dashoffset`
+- Changer la couleur de toute la page avec une variable CSS (`--couleur`) et une classe sur le `body`
+- Afficher le temps restant dans le titre de l'onglet avec `document.title`
+- Créer un son sans fichier avec la Web Audio API (`AudioContext`, oscillateur, volume)
+- Envoyer une notification du navigateur après avoir demandé la permission (`Notification.requestPermission()`)
+- Remettre le compteur de sessions à zéro chaque jour en enregistrant la date avec le nombre
+- Garder une saisie entre un minimum et un maximum avec `Math.min()` et `Math.max()`
+- Cacher des réglages dans un bloc dépliable avec `details` et `summary`, sans JavaScript
 
 ---
 Auteur : Théo Dorival (nyxatlas)

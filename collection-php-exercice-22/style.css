@@ -1,0 +1,283 @@
+/* Exercice 22 - Style de la collection PHP + MySQL */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete */
+.entete {
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+/* Contenu */
+.contenu {
+    max-width: 860px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #222831;
+    font-size: 26px;
+}
+
+h2 {
+    color: #222831;
+    font-size: 17px;
+    margin-top: 0;
+}
+
+.intro {
+    color: #888888;
+    font-size: 14px;
+}
+
+/* Messages */
+.succes,
+.alerte {
+    padding: 10px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.succes {
+    background-color: #e3f6ea;
+    border-left: 4px solid #1e8449;
+    color: #145a32;
+}
+
+.alerte {
+    background-color: #fde2e4;
+    border-left: 4px solid crimson;
+    color: #7a1020;
+}
+
+.erreur {
+    color: crimson;
+    font-size: 13px;
+    margin: 6px 0 0;
+}
+
+/* Formulaire */
+.formulaire {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.formulaire.modification {
+    border-color: #f9a826;
+    background-color: #fffaf0;
+}
+
+.champs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+    color: #555555;
+}
+
+input,
+select {
+    padding: 7px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #00adb5;
+    border-color: #00adb5;
+}
+
+input.invalide {
+    border-color: crimson;
+}
+
+.boutons {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+/* Boutons et liens-boutons */
+button,
+.bouton {
+    display: inline-block;
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover,
+.bouton:hover {
+    background-color: #007d83;
+}
+
+.gris {
+    background-color: #888888;
+}
+
+.gris:hover {
+    background-color: #666666;
+}
+
+.petit {
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+.rouge {
+    background-color: crimson;
+}
+
+.rouge:hover {
+    background-color: #a0102b;
+}
+
+/* Recherche */
+.recherche {
+    display: flex;
+    gap: 8px;
+    margin: 20px 0 10px;
+}
+
+.recherche input {
+    flex: 1;
+}
+
+/* Tableau */
+.tableau-conteneur {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    font-size: 14px;
+}
+
+th,
+td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #eeeeee;
+    text-align: left;
+}
+
+th {
+    background-color: #222831;
+    white-space: nowrap;
+}
+
+th,
+th a {
+    color: white;
+    font-weight: normal;
+    text-decoration: none;
+}
+
+th a:hover {
+    text-decoration: underline;
+}
+
+tbody tr:hover {
+    background-color: #e6f7f8;
+}
+
+.nombre {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.actions {
+    white-space: nowrap;
+}
+
+.actions form {
+    display: inline;
+}
+
+/* Etiquette de rarete */
+.rarete {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: #eeeeee;
+}
+
+.rarete.SR,
+.rarete.L {
+    background-color: #fff6d6;
+    color: #b7791f;
+}
+
+.rarete.SEC {
+    background-color: #fde2e4;
+    color: crimson;
+}
+
+.vide {
+    color: #888888;
+    text-align: center;
+}
+
+/* Statistiques */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.stats p {
+    margin: 0;
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}

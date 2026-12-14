@@ -19,6 +19,8 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 | [motdepasse-exercice-19](./motdepasse-exercice-19) | 19e site : un générateur de mots de passe sécurisé (hasard cryptographique, réglages, entropie, copie en un clic) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/motdepasse-exercice-19/) |
 | [pomodoro-exercice-20](./pomodoro-exercice-20) | 20e site : un minuteur Pomodoro (travail / pauses, cercle de progression, son, notifications, sessions du jour) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/pomodoro-exercice-20/) |
 | [contact-php-exercice-21](./contact-php-exercice-21) | 21e site, premier en PHP : un formulaire de contact vérifié par le serveur (CSRF, anti-robot, XSS, Post/Redirect/Get) | PHP, HTML, CSS | [Code et lancement](./contact-php-exercice-21#readme) |
+| [collection-php-exercice-22](./collection-php-exercice-22) | 22e site : la collection de cartes de l'exercice 14, enregistrée dans une base MySQL (CRUD complet avec PDO, recherche, tri) | PHP, MySQL, HTML, CSS | [Code et lancement](./collection-php-exercice-22#readme) |
+| [connexion-php-exercice-23](./connexion-php-exercice-23) | 23e site : un espace membre (inscription, connexion, déconnexion, page réservée aux membres) | PHP, MySQL, HTML, CSS | [Code et lancement](./connexion-php-exercice-23#readme) |
 
 Les exercices en PHP ne peuvent pas tourner sur GitHub Pages : leur dossier explique comment les lancer sur son ordinateur et liste les tests réalisés.
 
@@ -165,6 +167,21 @@ Les exercices en PHP ne peuvent pas tourner sur GitHub Pages : leur dossier expl
 - Garder des informations d'une page à l'autre avec `session_start()` et `$_SESSION`
 - Éviter le double envoi avec la méthode Post/Redirect/Get : `header("Location: ...")` puis `exit`
 - Mélanger PHP et HTML avec `<?= ?>`, `if / endif` et `foreach / endforeach`
+
+**Exercice 22 (PHP + MySQL)**
+- Créer une base et une table en SQL (`CREATE TABLE`, clé primaire, `UNIQUE`, `ENUM`, `DECIMAL`)
+- Se connecter à MySQL avec PDO et un fichier de configuration qui ne va pas sur GitHub (`.gitignore`)
+- Faire un CRUD complet : `INSERT`, `SELECT`, `UPDATE`, `DELETE`
+- Utiliser des requêtes préparées (`prepare` + `execute`) pour bloquer l'injection SQL
+- Trier sans danger grâce à une liste blanche de colonnes, chercher avec `LIKE`
+- Calculer des statistiques avec `COUNT` et `SUM`, et gérer l'erreur de doublon (code 23000)
+
+**Exercice 23 (PHP + MySQL)**
+- Enregistrer un mot de passe avec `password_hash()` et le vérifier avec `password_verify()`
+- Garder un utilisateur connecté avec `$_SESSION`, et protéger une page avec une fonction `exigerConnexion()`
+- Changer l'identifiant de session à la connexion (`session_regenerate_id`) et sécuriser le cookie (`httponly`, `samesite`)
+- Limiter les essais de connexion contre la force brute
+- Découper un site en fichiers réutilisables avec `require` (haut de page, bas de page, fonctions)
 
 ---
 Auteur : Théo Dorival (nyxatlas)

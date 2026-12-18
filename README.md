@@ -21,6 +21,8 @@ Mes projets web de niveau intermédiaire, réalisés pendant ma préparation au 
 | [contact-php-exercice-21](./contact-php-exercice-21) | 21e site, premier en PHP : un formulaire de contact vérifié par le serveur (CSRF, anti-robot, XSS, Post/Redirect/Get) | PHP, HTML, CSS | [Code et lancement](./contact-php-exercice-21#readme) |
 | [collection-php-exercice-22](./collection-php-exercice-22) | 22e site : la collection de cartes de l'exercice 14, enregistrée dans une base MySQL (CRUD complet avec PDO, recherche, tri) | PHP, MySQL, HTML, CSS | [Code et lancement](./collection-php-exercice-22#readme) |
 | [connexion-php-exercice-23](./connexion-php-exercice-23) | 23e site : un espace membre (inscription, connexion, déconnexion, page réservée aux membres) | PHP, MySQL, HTML, CSS | [Code et lancement](./connexion-php-exercice-23#readme) |
+| [collection-membres-exercice-24](./collection-membres-exercice-24) | 24e site : les exercices 22 et 23 réunis, chaque membre gère sa propre collection et un classement public compare les collections (clé étrangère, jointures) | PHP, MySQL, HTML, CSS | [Code et lancement](./collection-membres-exercice-24#readme) |
+| [budget-exercice-25](./budget-exercice-25) | 25e site : un gestionnaire de budget (revenus / dépenses par mois, limite mensuelle, graphique en anneau, export CSV) | HTML, CSS, JavaScript | [Ouvrir](https://nyxatlas.github.io/projets-intermediaire/budget-exercice-25/) |
 
 Les exercices en PHP ne peuvent pas tourner sur GitHub Pages : leur dossier explique comment les lancer sur son ordinateur et liste les tests réalisés.
 
@@ -182,6 +184,20 @@ Les exercices en PHP ne peuvent pas tourner sur GitHub Pages : leur dossier expl
 - Changer l'identifiant de session à la connexion (`session_regenerate_id`) et sécuriser le cookie (`httponly`, `samesite`)
 - Limiter les essais de connexion contre la force brute
 - Découper un site en fichiers réutilisables avec `require` (haut de page, bas de page, fonctions)
+
+**Exercice 24 (PHP + MySQL)**
+- Relier deux tables avec une clé étrangère (`FOREIGN KEY ... REFERENCES ... ON DELETE CASCADE`)
+- Faire une clé `UNIQUE` sur plusieurs colonnes (un membre ne peut pas avoir deux fois la même carte)
+- Assembler des tables avec `INNER JOIN` et `LEFT JOIN`, et regrouper avec `GROUP BY`
+- Écrire une sous-requête pour calculer le rang d'un membre
+- Protéger les données de chaque membre : `AND utilisateur_id = ?` avec l'id de la session dans chaque requête, pour qu'on ne puisse pas modifier les cartes d'un autre en changeant l'id
+
+**Exercice 25**
+- Dessiner un graphique en anneau dans un `canvas` avec `arc()`, `fill()` et `fillText()`
+- Calculer des totaux avec `reduce()` et regrouper des données avec un objet `Map`
+- Afficher des montants en euros avec `Intl.NumberFormat`
+- Filtrer les opérations par mois avec `<input type="month">` et `startsWith()`
+- Protéger un export CSV contre l'injection de formules dans Excel
 
 ---
 Auteur : Théo Dorival (nyxatlas)

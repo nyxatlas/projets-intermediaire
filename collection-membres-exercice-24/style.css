@@ -1,0 +1,386 @@
+/* Exercice 24 - Style de la collection par membre */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete avec le menu */
+.entete {
+    background-color: #222831;
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+nav a,
+nav .lien {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover,
+nav .lien:hover {
+    color: #00adb5;
+}
+
+nav form {
+    margin: 0;
+}
+
+/* Bouton qui ressemble a un lien */
+button.lien {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Contenu */
+.contenu {
+    max-width: 440px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #222831;
+    font-size: 26px;
+}
+
+h2 {
+    color: #222831;
+    font-size: 18px;
+    margin: 0 0 8px;
+}
+
+/* Messages */
+.info,
+.alerte {
+    padding: 10px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.info {
+    background-color: #e3f6ea;
+    border-left: 4px solid #1e8449;
+    color: #145a32;
+}
+
+.alerte {
+    background-color: #fde2e4;
+    border-left: 4px solid crimson;
+    color: #7a1020;
+}
+
+/* Formulaires */
+.formulaire {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.champ {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 2px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+input:focus {
+    outline: none;
+    border-color: #00adb5;
+}
+
+input.invalide {
+    border-color: crimson;
+}
+
+.erreur {
+    color: crimson;
+    font-size: 12px;
+    margin: 4px 0 0;
+}
+
+.formulaire button {
+    width: 100%;
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.formulaire button:hover {
+    background-color: #007d83;
+}
+
+.lien-bas {
+    text-align: center;
+    font-size: 14px;
+    margin: 15px 0 0;
+}
+
+.lien-bas a {
+    color: #007d83;
+}
+
+/* Pages larges (tableaux) */
+.contenu.large {
+    max-width: 860px;
+}
+
+.intro,
+.vide {
+    color: #888888;
+    font-size: 14px;
+}
+
+.vide {
+    text-align: center;
+}
+
+/* Formulaire de la collection (champs cote a cote) */
+.champs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 10px;
+}
+
+.champs label {
+    font-weight: normal;
+    font-size: 13px;
+    color: #555555;
+}
+
+select {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.formulaire.modification {
+    border-color: #f9a826;
+    background-color: #fffaf0;
+}
+
+.boutons {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.boutons button {
+    width: auto;
+    padding: 8px 14px;
+}
+
+.bouton,
+.actions button {
+    display: inline-block;
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.gris {
+    background-color: #888888;
+}
+
+.petit,
+.actions button.petit {
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+.rouge,
+.actions button.rouge {
+    background-color: crimson;
+}
+
+/* Tableaux */
+.tableau-conteneur {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    font-size: 14px;
+}
+
+th,
+td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #eeeeee;
+    text-align: left;
+}
+
+th {
+    background-color: #222831;
+    color: white;
+    font-weight: normal;
+    white-space: nowrap;
+}
+
+th a {
+    color: white;
+    text-decoration: none;
+}
+
+th a:hover {
+    text-decoration: underline;
+}
+
+tbody tr:hover {
+    background-color: #e6f7f8;
+}
+
+tr.moi {
+    background-color: #fff6d6;
+    font-weight: bold;
+}
+
+.nombre {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.actions {
+    white-space: nowrap;
+}
+
+.actions form {
+    display: inline;
+}
+
+/* Etiquette de rarete */
+.rarete {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: #eeeeee;
+}
+
+.rarete.SR,
+.rarete.L {
+    background-color: #fff6d6;
+    color: #b7791f;
+}
+
+.rarete.SEC {
+    background-color: #fde2e4;
+    color: crimson;
+}
+
+/* Statistiques */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.stats p {
+    margin: 0;
+}
+
+/* Top 5 des cartes */
+h2 {
+    margin-top: 30px;
+}
+
+.formulaire h2 {
+    margin-top: 0;
+}
+
+.top {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 12px 12px 12px 35px;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.top .rarete {
+    line-height: 1.4;
+}
+
+.proprio {
+    color: #888888;
+}
+
+.stats sup {
+    line-height: 0;
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}

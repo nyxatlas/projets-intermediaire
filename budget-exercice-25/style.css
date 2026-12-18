@@ -1,0 +1,371 @@
+/* Exercice 25 - Style du gestionnaire de budget */
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+}
+
+/* En-tete */
+.entete {
+    background-color: #222831;
+    padding: 10px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #00adb5;
+}
+
+/* Contenu */
+.contenu {
+    max-width: 860px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.titre-ligne {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+h1 {
+    color: #222831;
+    font-size: 26px;
+    margin: 0;
+}
+
+h2 {
+    color: #222831;
+    font-size: 17px;
+    margin: 0 0 12px;
+}
+
+.mois {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+/* Blocs blancs */
+.bloc {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+/* Resume du mois */
+.resume {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.case {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 12px 15px;
+}
+
+.case p {
+    margin: 0;
+    font-size: 13px;
+    color: #888888;
+}
+
+.case .montant {
+    font-size: 20px;
+    font-weight: bold;
+    color: #222831;
+    margin-top: 4px;
+}
+
+.case .vert {
+    color: #1e8449;
+}
+
+.case .rouge {
+    color: crimson;
+}
+
+/* Limite et jauge */
+.limite-ligne {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 14px;
+}
+
+.limite-ligne input {
+    width: 120px;
+}
+
+.jauge {
+    height: 12px;
+    background-color: #eeeeee;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+.jauge-remplissage {
+    height: 100%;
+    width: 0;
+    background-color: #00adb5;
+    transition: width 0.3s;
+}
+
+.jauge-remplissage.attention {
+    background-color: #f9a826;
+}
+
+.jauge-remplissage.depasse {
+    background-color: crimson;
+}
+
+.limite-texte {
+    font-size: 13px;
+    margin: 8px 0 0;
+}
+
+.limite-texte:empty {
+    display: none;
+}
+
+/* Deux colonnes : formulaire + graphique */
+.colonnes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 15px;
+}
+
+/* Formulaire */
+form label {
+    display: block;
+    font-size: 13px;
+    color: #555555;
+    margin: 10px 0 4px;
+}
+
+.type {
+    display: flex;
+    gap: 20px;
+}
+
+.type label {
+    margin: 0;
+    font-size: 14px;
+    color: #333333;
+}
+
+input,
+select {
+    padding: 7px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+form input[type=text],
+form input[type=date],
+form select {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #00adb5;
+    border-color: #00adb5;
+}
+
+.erreur {
+    color: crimson;
+    font-size: 13px;
+    margin: 8px 0 0;
+    min-height: 18px;
+}
+
+button {
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #007d83;
+}
+
+form button {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.gris {
+    background-color: #888888;
+}
+
+.gris:hover {
+    background-color: #666666;
+}
+
+/* Graphique */
+canvas {
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.legende {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.pastille {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 8px;
+    vertical-align: middle;
+    flex-shrink: 0;
+}
+
+.vide {
+    color: #888888;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Liste des operations */
+.liste-entete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.liste-entete h2 {
+    margin: 0;
+}
+
+.liste-boutons {
+    display: flex;
+    gap: 8px;
+}
+
+.operations {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.operations li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.operations li:last-child {
+    border-bottom: none;
+}
+
+.infos {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    min-width: 0;
+}
+
+.infos strong {
+    overflow-wrap: anywhere;
+}
+
+.infos span {
+    font-size: 12px;
+    color: #888888;
+}
+
+.montant-ligne {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.revenu .montant-ligne {
+    color: #1e8449;
+}
+
+.depense .montant-ligne {
+    color: crimson;
+}
+
+.supprimer {
+    background-color: transparent;
+    color: #999999;
+    font-size: 20px;
+    padding: 0 6px;
+    line-height: 1;
+}
+
+.supprimer:hover {
+    background-color: #fde2e4;
+    color: crimson;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* Pied de page */
+.pied {
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+/* Telephone */
+@media (max-width: 700px) {
+    .entete {
+        padding: 10px 20px;
+    }
+
+    .resume,
+    .colonnes {
+        grid-template-columns: 1fr;
+    }
+
+    .case .montant {
+        font-size: 18px;
+    }
+}

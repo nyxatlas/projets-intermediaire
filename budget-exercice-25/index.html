@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercice 25 - Gestionnaire de budget</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="entete">
+<p class="logo">Théo<span>.dev</span></p>
+</div>
+
+<div class="contenu">
+
+<div class="titre-ligne">
+<h1>Mon budget</h1>
+<label class="mois">Mois
+<input type="month" id="mois">
+</label>
+</div>
+
+<!-- Les 3 chiffres du mois -->
+<div class="resume">
+<div class="case">
+<p>Revenus</p>
+<p class="montant vert" id="total-revenus">0,00 €</p>
+</div>
+<div class="case">
+<p>Dépenses</p>
+<p class="montant rouge" id="total-depenses">0,00 €</p>
+</div>
+<div class="case">
+<p>Solde</p>
+<p class="montant" id="solde">0,00 €</p>
+</div>
+</div>
+
+<!-- Limite de dépenses du mois -->
+<div class="bloc">
+<div class="limite-ligne">
+<label for="limite">Limite de dépenses par mois (€)</label>
+<input type="number" id="limite" min="0" step="10" placeholder="ex. 800">
+</div>
+<div class="jauge" id="jauge" hidden>
+<div class="jauge-remplissage" id="jauge-remplissage"></div>
+</div>
+<p class="limite-texte" id="limite-texte"></p>
+</div>
+
+<div class="colonnes">
+
+<!-- Formulaire d'ajout -->
+<form class="bloc" id="formulaire" novalidate>
+<h2>Ajouter une opération</h2>
+
+<div class="type">
+<label><input type="radio" name="type" value="depense" checked> Dépense</label>
+<label><input type="radio" name="type" value="revenu"> Revenu</label>
+</div>
+
+<label for="libelle">Libellé</label>
+<input type="text" id="libelle" maxlength="40" placeholder="ex. Courses">
+
+<label for="montant">Montant (€)</label>
+<input type="text" id="montant" inputmode="decimal" placeholder="ex. 42,50">
+
+<label for="categorie">Catégorie</label>
+<select id="categorie"></select>
+
+<label for="date">Date</label>
+<input type="date" id="date">
+
+<p class="erreur" id="erreur" role="alert"></p>
+<button type="submit">Ajouter</button>
+</form>
+
+<!-- Graphique -->
+<div class="bloc">
+<h2>Dépenses par catégorie</h2>
+<canvas id="graphique" width="220" height="220" aria-label="Graphique des dépenses par catégorie"></canvas>
+<ul class="legende" id="legende"></ul>
+<p class="vide" id="graphique-vide">Aucune dépense ce mois-ci.</p>
+</div>
+
+</div>
+
+<!-- Liste des operations -->
+<div class="bloc">
+<div class="liste-entete">
+<h2>Opérations du mois</h2>
+<div class="liste-boutons">
+<select id="filtre" aria-label="Filtrer les opérations">
+<option value="tout">Tout</option>
+<option value="revenu">Revenus</option>
+<option value="depense">Dépenses</option>
+</select>
+<button type="button" class="gris" id="export">Exporter en CSV</button>
+</div>
+</div>
+<ul class="operations" id="operations"></ul>
+<p class="vide" id="liste-vide">Aucune opération pour ce mois.</p>
+</div>
+
+</div>
+
+<div class="pied">
+<p>Exercice 25 - Théo Dorival - BTS SIO SLAM</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
